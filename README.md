@@ -2,4 +2,4 @@
 - 👀 I’m interested in Programming
 - 🌱 I’m currently learning C++/JAVA and MERN Stack web Dev
 - 💞️ I’m looking to collaborate on Web Development 
-- 📫 How to reach me Email - deepengineeryt@gmail.com
+- 📫 How to reach me Email - deepanshustack@gmail.com
